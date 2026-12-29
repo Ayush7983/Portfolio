@@ -52,12 +52,12 @@ const projects = [
   },
   {
     number: "03",
-    name: "Task Scheduler & Thread Pool",
-    tag: "C++",
+    name: "Blockchain in Rental Properties",
+    tag: "Solidity",
     description:
-      "A work-stealing thread pool with priority queues and dependency-aware scheduling that keeps every worker busy without losing task ordering.",
-    details: "Work-stealing deque · Priorities · Dependencies · Graceful shutdown",
-    href: "https://github.com/Ayush7983",
+      "DecentRental, a blockchain-based rental dApp where landlords list properties and tenants request rentals, with transparent agreements and ETH payments without intermediaries.",
+    details: "Solidity smart contracts · React & TypeScript · Hardhat · ETH payments",
+    href: "https://github.com/Ayush7983/Blockchain-in-Rental-properties",
   },
 ];
 
